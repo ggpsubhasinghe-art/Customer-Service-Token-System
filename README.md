@@ -1,7 +1,7 @@
 # Customer Service Token System
 
 > **Java Swing • NetBeans IDE • First-Come, First-Served (FCFS) Queue**  
-> **Developer:** Geeth Gaurawa Prabhath Subhasinghe | **Reg No:** REG/202X/XXXX
+> **Developer:** Geeth Gaurawa Prabhath Subhasinghe
 
 ![Java](https://img.shields.io/badge/Language-Java%20Swing-0284C7?style=for-the-badge)
 ![IDE](https://img.shields.io/badge/IDE-NetBeans-059669?style=for-the-badge)
